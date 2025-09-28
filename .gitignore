@@ -205,3 +205,26 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# --------------------------
+# Project-specific ignores
+# --------------------------
+
+# Evidence files (raw user uploads)
+data/evidence_raw/
+data/sample_papers/
+legal_content/
+
+# Results and generated artifacts
+results/
+index/
+
+# Local configuration
+.env
+*.env
+
+# Streamlit temporary files
+.streamlit/
+
+# Logs
+*.log
